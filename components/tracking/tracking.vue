@@ -81,7 +81,7 @@
 
 <script setup lang="ts">
 useSeoMeta({
-  title: "Track Your Shipment - Nogal",
+  title: "Track Your Shipment - Clinpcorp",
   description:
     "Track your shipment in real-time with our tracking system. Enter your tracking ID and document ID to get updates on your package.",
 });

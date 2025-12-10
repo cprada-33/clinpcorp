@@ -3,9 +3,7 @@
     <v-container>
       <v-row>
         <v-col cols="12" md="4" class="mb-6 mb-md-0">
-          <h3 class="text-h5 font-weight-bold mb-3">
-            Nogal Internacional Services Inc
-          </h3>
+          <h3 class="text-h5 font-weight-bold mb-3">Clinpcorp Corporation</h3>
           <p class="text-body-2 mb-4">
             Your trusted partner in global logistics and freight forwarding.
             Delivering excellence across continents.

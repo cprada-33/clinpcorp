@@ -1,113 +1,113 @@
 <template>
-  <div class="services-banner">
-    <div class="banner-top">
-      <img src="/logo.png" :alt="$t('common.logoAlt')" />
-    </div>
+  <v-container fluid>
+    <v-row align="center" class="service-card-row">
+      <v-col cols="12" md="6" :order="contentOrder" class="content-column">
+        <div class="content-wrapper">
+          <h1 class="text-h2 font-weight-bold font-italic pb-5">
+            {{ title }}
+          </h1>
+          <p class="service-description">
+            {{ description }}
+          </p>
+          <v-btn
+            :color="buttonColor"
+            :variant="buttonVariant"
+            size="large"
+            class="mt-4">
+            {{ buttonText }}
+          </v-btn>
+        </div>
+      </v-col>
 
-    <div class="banner-image">
-      <img src="/layout/ship.png" :alt="$t('services.banner.imageAlt')" />
-    </div>
-
-    <div
-      v-for="service in services"
-      :key="service.id"
-      :class="`banner-bottom bg-primary ${service.extraClass}`">
-      <static-services-service-card
-        :title="service.title"
-        :image-alt="service.imageAlt"
-        :description="service.description"
-        :image-src="service.imageSrc"
-        :image-position="service.imagePosition" />
-    </div>
-  </div>
+      <v-col cols="12" md="6" :order="imageOrder">
+        <v-img :src="imageSrc" :alt="imageAlt" class="service-image" />
+      </v-col>
+    </v-row>
+  </v-container>
 </template>
 
 <script setup lang="ts">
-interface Service {
-  id: number;
+interface Props {
   title: string;
-  imageAlt: string;
   description: string;
   imageSrc: string;
-  imagePosition: "left" | "right";
-  extraClass: string;
+  imageAlt?: string;
+  buttonText: string;
+  buttonColor?: string;
+  buttonVariant?: "flat" | "elevated" | "tonal" | "outlined" | "text" | "plain";
+  imagePosition?: "left" | "right";
 }
 
-const { t } = useI18n()
+const props = withDefaults(defineProps<Props>(), {
+  imageAlt: "",
+  buttonColor: "secondary",
+  buttonVariant: "elevated",
+  imagePosition: "right",
+});
 
-const services: Service[] = [
-  {
-    id: 1,
-    title: t('services.multimodal.title'),
-    imageAlt: t('services.multimodal.imageAlt'),
-    description: t('services.multimodal.detailedDescription'),
-    imageSrc: "/layout/service-multimodal.png",
-    imagePosition: "left",
-    extraClass: "pt-md-10 pt-15",
-  },
-  {
-    id: 2,
-    title: t('services.forwarder.title'),
-    imageAlt: t('services.forwarder.imageAlt'),
-    description: t('services.forwarder.detailedDescription'),
-    imageSrc: "/layout/service-forwarder.png",
-    imagePosition: "right",
-    extraClass: "",
-  },
-  {
-    id: 3,
-    title: t('services.chartering.title'),
-    imageAlt: t('services.chartering.imageAlt'),
-    description: t('services.chartering.detailedDescription'),
-    imageSrc: "/layout/service-chartering.png",
-    imagePosition: "left",
-    extraClass: "",
-  },
-];
+const imageOrder = computed(() => {
+  return props.imagePosition === "left" ? 1 : 2;
+});
+
+const contentOrder = computed(() => {
+  return props.imagePosition === "left" ? 2 : 1;
+});
 </script>
 
 <style scoped lang="scss">
-.services-banner {
-  position: relative;
-  min-height: 100vh;
+.service-card-row {
+  min-height: 400px;
 }
 
-.banner-top {
-  height: 30vh;
-  background-color: white;
+.service-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.content-column {
   display: flex;
   align-items: center;
-  justify-content: center;
+  padding: 2rem;
+}
 
-  img {
-    max-width: 100%;
-    max-height: 100%;
-    object-fit: contain;
+.content-wrapper {
+  width: 100%;
+}
+
+.service-description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #666;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .service-card-row {
+    flex-direction: column !important;
+    min-height: auto;
   }
-}
 
-.banner-bottom {
-  min-height: 70vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
+  .image-column,
+  .content-column {
+    order: unset !important;
+  }
 
-.banner-image {
-  position: absolute;
-  top: 30vh;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  z-index: 10;
+  .image-container {
+    aspect-ratio: 16 / 10;
+  }
 
-  img {
-    width: 120px;
-    height: 120px;
-    object-fit: contain;
-    background-color: white;
-    border-radius: 50%;
-    padding: 20px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  .content-column {
+    padding: 1rem;
+  }
+
+  .service-title {
+    font-size: 1.5rem;
+  }
+
+  .service-description {
+    font-size: 1rem;
   }
 }
 </style>

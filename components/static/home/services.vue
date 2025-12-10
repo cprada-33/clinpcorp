@@ -1,21 +1,25 @@
 <template>
-  <h1 class="pt-10 pb-6 pl-15 text-secondary">
-    {{ $t("home.services.title") }}
-  </h1>
-  <v-container>
+  <v-container class="py-15">
+    <h1 class="text-center py-10">
+      {{ $t("home.services.title") }}
+    </h1>
     <v-row>
-      <v-col v-for="service in services" :key="service.id" cols="12" md="4">
-        <static-home-service-card
-          :title="$t(service.titleKey)"
-          :description="$t(service.descriptionKey)"
-          :logo="service.logo" />
+      <v-col
+        v-for="service in services"
+        :key="service.id"
+        cols="12"
+        md="4"
+        class="d-flex flex-column align-center text-center">
+        <v-icon :icon="service.logo" size="64" color="secondary" class="mb-4" />
+        <h3 class="mb-2">{{ $t(service.titleKey) }}</h3>
+        <p class="text-body-2">{{ $t(service.descriptionKey) }}</p>
       </v-col>
     </v-row>
     <v-row>
       <v-col class="d-flex justify-center">
         <common-btn
           :text="$t('home.services.viewAll')"
-          class="bg-secondary"
+          class="bg-secondary my-10"
           :to="$localePath('/services')" />
       </v-col>
     </v-row>
@@ -26,21 +30,21 @@
 const services = [
   {
     id: 1,
-    titleKey: "services.multimodal.title",
-    descriptionKey: "services.multimodal.description",
-    logo: "/layout/service-multimodal.png",
+    titleKey: "services.maritime.title",
+    descriptionKey: "services.maritime.description",
+    logo: "mdi-waves",
   },
   {
     id: 2,
-    titleKey: "services.forwarder.title",
-    descriptionKey: "services.forwarder.description",
-    logo: "/layout/service-forwarder.png",
+    titleKey: "services.logistical.title",
+    descriptionKey: "services.logistical.description",
+    logo: "mdi-cogs",
   },
   {
     id: 3,
-    titleKey: "services.chartering.title",
-    descriptionKey: "services.chartering.description",
-    logo: "/layout/service-chartering.png",
+    titleKey: "services.commercial.title",
+    descriptionKey: "services.commercial.description",
+    logo: "mdi-handshake",
   },
 ];
 </script>

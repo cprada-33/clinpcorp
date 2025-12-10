@@ -5,7 +5,7 @@
         <v-col cols="12" md="6" class="text-center text-md-start">
           <p class="text-body-2 text-grey-lighten-1 mb-0">
             {{ $t("common.copyright", { year: new Date().getFullYear() }) }}
-            Nogal Logistics - Admin Portal
+            Clinpcorp - Admin Portal
           </p>
         </v-col>
         <v-col cols="12" md="6" class="text-center text-md-end">
@@ -17,11 +17,7 @@
             prepend-icon="mdi-help-circle">
             Help
           </v-btn>
-          <v-btn
-            to="/terms"
-            variant="text"
-            size="small"
-            color="grey-lighten-1">
+          <v-btn to="/terms" variant="text" size="small" color="grey-lighten-1">
             Terms
           </v-btn>
           <v-btn

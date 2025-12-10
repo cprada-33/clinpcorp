@@ -4,7 +4,7 @@
     <NuxtLink to="/">
       <img
         src="/logo.png"
-        alt="Nogal"
+        alt="Clinpcorp"
         class="ml-2"
         style="max-width: 120px; height: auto" />
     </NuxtLink>
@@ -29,7 +29,7 @@
         <NuxtLink v-if="!rail" to="/" class="logo-link">
           <img
             src="/logo.png"
-            alt="Nogal Logo"
+            alt="Clinpcorp Logo"
             class="logo-image"
             style="max-width: 160px; height: auto" />
         </NuxtLink>
@@ -142,7 +142,7 @@ const userName = computed(() => {
 });
 
 const userEmail = computed(() => {
-  return auth.user.value?.email || "admin@nogal.com";
+  return auth.user.value?.email || "admin@clinpcorp.com";
 });
 
 const navigationItems = computed(() => [

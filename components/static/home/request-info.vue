@@ -1,27 +1,28 @@
 <template>
-  <v-container fluid class="bg-primary">
-    <v-row>
-      <v-col cols="12" class="text-center">
-        <h2 class="banner-title my-8">REQUEST INFO</h2>
-      </v-col>
-    </v-row>
-
-    <v-row class="mx-15">
-      <v-col v-for="option in options" :key="option.id" cols="12" md="6">
-        <common-selectable-card
-          :title="option.title"
-          :description="option.description"
-          :icon="option.icon"
-          :selected="selectedOption === option.id"
-          @click="selectOption(option.id)" />
+  <v-container fluid class="bg-grey-lighten-4 py-12">
+    <v-row class="justify-center mb-8">
+      <v-col cols="auto">
+        <v-btn
+          size="large"
+          elevation="0"
+          :color="selectedOption === 'quote' ? 'primary' : 'grey-lighten-2'"
+          @click="selectOption('quote')">
+          Request a Quote
+        </v-btn>
+        <v-btn
+          size="large"
+          elevation="0"
+          :color="selectedOption === 'booking' ? 'primary' : 'grey-lighten-2'"
+          @click="selectOption('booking')">
+          Make a Booking
+        </v-btn>
       </v-col>
     </v-row>
 
     <Transition name="form-slide">
-      <v-row v-if="selectedOption">
-        <v-col cols="12">
+      <v-row v-if="selectedOption" class="justify-center">
+        <v-col cols="12" md="8" lg="6">
           <div ref="formContainer" class="form-container text-black">
-            <h2 class="form-title mb-6">{{ getSelectedOptionTitle() }}</h2>
             <forms-shipping-quote v-if="selectedOption === 'quote'" />
             <forms-booking v-else-if="selectedOption === 'booking'" />
           </div>
@@ -34,38 +35,17 @@
 <script setup lang="ts">
 import { ref, watch, nextTick } from "vue";
 
-interface Option {
-  id: string;
-  title: string;
-  description: string;
-  icon: string;
-}
-
 const selectedOption = ref<string>("");
 const formContainer = ref<HTMLElement | null>(null);
-
-const options: Option[] = [
-  {
-    id: "quote",
-    title: "Quote",
-    description: "Request a detailed quote for your ship",
-    icon: "mdi-currency-usd",
-  },
-  {
-    id: "booking",
-    title: "Booking",
-    description: "Request your booking document",
-    icon: "mdi-text-box",
-  },
-];
 
 const selectOption = (optionId: string) => {
   selectedOption.value = selectedOption.value === optionId ? "" : optionId;
 };
 
 const getSelectedOptionTitle = () => {
-  const option = options.find((opt) => opt.id === selectedOption.value);
-  return option ? option.title : "";
+  if (selectedOption.value === "quote") return "Request a Quote";
+  if (selectedOption.value === "booking") return "Make a Booking";
+  return "";
 };
 
 watch(selectedOption, (newValue) => {
@@ -78,7 +58,7 @@ watch(selectedOption, (newValue) => {
 
         window.scrollTo({
           top: offsetPosition,
-          behavior: 'smooth'
+          behavior: "smooth",
         });
       }
     });

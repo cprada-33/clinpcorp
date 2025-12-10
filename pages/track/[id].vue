@@ -49,14 +49,18 @@
                 size="small">
                 <div class="mb-4">
                   <div class="font-weight-bold">{{ statusItem.label }}</div>
-                  <div v-if="statusItem.date" class="text-caption text-medium-emphasis">
+                  <div
+                    v-if="statusItem.date"
+                    class="text-caption text-medium-emphasis">
                     {{ formatDateTime(statusItem.date) }}
                   </div>
                   <div v-if="statusItem.location" class="text-caption mt-1">
                     <v-icon size="small" class="me-1">mdi-map-marker</v-icon>
                     {{ statusItem.location }}
                   </div>
-                  <div v-if="statusItem.notes" class="text-body-2 mt-2 pa-2 bg-grey-lighten-4 rounded">
+                  <div
+                    v-if="statusItem.notes"
+                    class="text-body-2 mt-2 pa-2 bg-grey-lighten-4 rounded">
                     {{ statusItem.notes }}
                   </div>
                 </div>
@@ -278,7 +282,8 @@
 
           <v-card-text>
             <p class="text-body-2 mb-4">
-              If you have any questions about your shipment, please contact our support team.
+              If you have any questions about your shipment, please contact our
+              support team.
             </p>
             <v-btn
               to="/contact"
@@ -301,7 +306,8 @@
             <v-icon icon="mdi-check-circle" size="64" class="mb-3" />
             <div class="text-h5 mb-2">Shipment Delivered Successfully!</div>
             <div class="text-body-1" v-if="shipment.actualArrivalDate">
-              Your shipment was delivered on {{ formatDate(shipment.actualArrivalDate) }}
+              Your shipment was delivered on
+              {{ formatDate(shipment.actualArrivalDate) }}
             </div>
           </v-card-text>
         </v-card>
@@ -352,18 +358,18 @@ const shipment = computed(() => currentShipment.value);
 
 const statusTimeline = computed(() => {
   if (!shipment.value) {
-    console.log('Timeline: No shipment data');
+    console.log("Timeline: No shipment data");
     return [];
   }
 
-  console.log('Building timeline. Shipment:', shipment.value);
-  console.log('Shipment updates:', shipmentUpdates.value);
+  console.log("Building timeline. Shipment:", shipment.value);
+  console.log("Shipment updates:", shipmentUpdates.value);
 
   const timeline = [];
 
   // Add shipment creation
   timeline.push({
-    label: 'Shipment Created',
+    label: "Shipment Created",
     completed: true,
     date: shipment.value.createdAt,
     location: `${shipment.value.origin.city}, ${shipment.value.origin.country}`,
@@ -384,15 +390,15 @@ const statusTimeline = computed(() => {
       });
     });
   } else {
-    console.log('No updates found');
+    console.log("No updates found");
   }
 
   // Sort by date descending (most recent first)
-  const sorted = timeline.sort((a, b) =>
-    new Date(b.date).getTime() - new Date(a.date).getTime()
+  const sorted = timeline.sort(
+    (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
   );
 
-  console.log('Final timeline:', sorted);
+  console.log("Final timeline:", sorted);
   return sorted;
 });
 
@@ -444,18 +450,24 @@ const formatDateTime = (dateString: string) => {
 
 const loadShipment = async () => {
   try {
-    console.log('Loading shipment...', { trackingNumber, bookingReference });
+    console.log("Loading shipment...", { trackingNumber, bookingReference });
 
     // Load shipment data first
-    const shipmentResult = await trackShipment(trackingNumber, bookingReference);
-    console.log('Shipment loaded:', shipmentResult);
+    const shipmentResult = await trackShipment(
+      trackingNumber,
+      bookingReference
+    );
+    console.log("Shipment loaded:", shipmentResult);
 
     // Then load updates
     try {
-      const updatesResult = await trackShipmentUpdates(trackingNumber, bookingReference);
-      console.log('Updates loaded:', updatesResult);
+      const updatesResult = await trackShipmentUpdates(
+        trackingNumber,
+        bookingReference
+      );
+      console.log("Updates loaded:", updatesResult);
     } catch (updateError) {
-      console.error('Error loading updates (continuing anyway):', updateError);
+      console.error("Error loading updates (continuing anyway):", updateError);
       // Don't fail the whole page if updates fail
     }
   } catch (error) {
@@ -473,7 +485,7 @@ onMounted(() => {
 });
 
 useSeoMeta({
-  title: `Track Shipment ${trackingNumber} - Nogal`,
+  title: `Track Shipment ${trackingNumber} - Clinpcorp`,
   description: `Track your shipment ${trackingNumber} and get real-time updates on your package delivery.`,
 });
 </script>

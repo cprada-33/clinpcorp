@@ -3,7 +3,7 @@ import * as components from "vuetify/components";
 import * as directives from "vuetify/directives";
 import { aliases, mdi } from "vuetify/iconsets/mdi";
 import "@mdi/font/css/materialdesignicons.css";
-import "@fontsource-variable/work-sans";
+import "@fontsource-variable/inter";
 
 export default defineNuxtPlugin((nuxtApp) => {
   const vuetify = createVuetify({
@@ -21,9 +21,9 @@ export default defineNuxtPlugin((nuxtApp) => {
       themes: {
         light: {
           colors: {
-            primary: "#1c1e40",
-            secondary: "#f77d25",
-            accent: "#82B1FF",
+            primary: "#00476e",
+            secondary: "#00476e",
+            accent: "#03ffff",
             error: "#FF5252",
             info: "#2196F3",
             success: "#4CAF50",

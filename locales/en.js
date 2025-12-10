@@ -4,30 +4,30 @@ export default {
     about: "About",
     services: "Services",
     contact: "Contact",
-    tracking: "Tracking",
+    tracking: "Track shipment",
     login: "Login",
   },
   common: {
-    copyright: "© 2025 Nogal Internacional Services Inc",
+    copyright: "© 2025 Clinpcorp Internacional Services Inc",
     seeMore: "See more",
-    logoAlt: "Nogal logo",
+    logoAlt: "Clinpcorp logo",
   },
   home: {
     banner: {
-      title: "WELCOME TO NOGAL INTERNACIONAL SERVICES INC",
+      title: "GLOBAL SHIPPING & LOGISTICS",
       subtitle: "Your partner in global logistics solutions",
       cta: "View ships",
     },
     services: {
-      title: "SERVICES",
+      title: "OUR CORE SERVICES",
       viewAll: "View all services",
     },
   },
   contact: {
     title: "Contact",
     worldMapAlt: "world-map",
-    phone: "+1 786 431 9830",
-    email: "info{'@'}nogalinternacional.com",
+    phone: "+1 786 6593582",
+    email: "info{'@'}clinpcorp.com",
     offices: {
       title: "OFFICES",
       usa: {
@@ -49,6 +49,21 @@ export default {
   services: {
     banner: {
       imageAlt: "Services",
+    },
+    maritime: {
+      title: "Maritime",
+      description:
+        "Comprehensive maritime transportation solutions including vessel chartering, port operations, and cargo management.",
+    },
+    logistical: {
+      title: "Logistical",
+      description:
+        "End-to-end logistics services optimizing your supply chain through integrated multimodal transport solutions.",
+    },
+    commercial: {
+      title: "Commercial",
+      description:
+        "Strategic commercial services facilitating international trade operations and business development.",
     },
     multimodal: {
       title: "Multimodal Logistic Agent",

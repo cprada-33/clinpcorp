@@ -1,7 +1,10 @@
 <template>
   <div class="banner-container">
+    <img
+      src="/layout/banner_one.webp"
+      alt="Banner"
+      class="banner-image">
     <div class="image-overlay" />
-    <common-carousel :images="images" height="100vh" />
     <div class="banner-content">
       <h1 class="banner-title">{{ $t("home.banner.title") }}</h1>
       <h2 class="banner-subtitle">
@@ -13,19 +16,23 @@
 </template>
 
 <script lang="ts" setup>
-const images = [
-  "/layout/banner_one.webp",
-  "/layout/banner_two.jpg",
-  "/layout/banner_three.webp",
-  "/layout/banner_four.webp",
-];
 </script>
 
 <style scoped>
 .banner-container {
   position: relative;
-  height: 100vh;
+  height: 90vh;
   overflow: hidden;
+}
+
+.banner-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
 }
 
 .image-overlay {

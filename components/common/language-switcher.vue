@@ -4,9 +4,7 @@
       <v-icon
         icon="mdi-web"
         v-bind="props"
-        variant="text"
-        class="text-capitalize"
-        prepend-icon="mdi-translate"
+        class="text-capitalize bg-grey pa-4 rounded-lg"
         :color="color" />
     </template>
     <v-list>

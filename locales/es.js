@@ -4,7 +4,7 @@ export default {
     about: "Nosotros",
     services: "Servicios",
     contact: "Contacto",
-    tracking: "Rastreo",
+    tracking: "Rastrear envío",
     login: "Iniciar Sesión",
   },
   common: {
@@ -19,15 +19,15 @@ export default {
       cta: "Ver embarcaciones",
     },
     services: {
-      title: "SERVICIOS",
+      title: "NUESTROS SERVICIOS",
       viewAll: "Ver todos los servicios",
     },
   },
   contact: {
     title: "Contacto",
     worldMapAlt: "mapa-mundial",
-    phone: "+1 786 431 9830",
-    email: "info{'@'}nogalinternacional.com",
+    phone: "+1 786 6593582",
+    email: "info{'@'}clinpcorp.com",
     offices: {
       title: "OFICINAS",
       usa: {
@@ -49,6 +49,21 @@ export default {
   services: {
     banner: {
       imageAlt: "Servicios",
+    },
+    maritime: {
+      title: "Marítimo",
+      description:
+        "Soluciones integrales de transporte marítimo incluyendo fletamento de buques, operaciones portuarias y gestión de carga.",
+    },
+    logistical: {
+      title: "Logístico",
+      description:
+        "Servicios logísticos de principio a fin optimizando tu cadena de suministro a través de soluciones de transporte multimodal integradas.",
+    },
+    commercial: {
+      title: "Comercial",
+      description:
+        "Servicios comerciales estratégicos que facilitan operaciones de comercio internacional y desarrollo de negocios.",
     },
     multimodal: {
       title: "Agente Logístico Multimodal",

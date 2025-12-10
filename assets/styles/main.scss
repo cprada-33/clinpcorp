@@ -7,9 +7,31 @@ html {
 }
 
 body {
-  font-family: "Work Sans Variable", sans-serif;
+  font-family: "Inter Variable", sans-serif;
   line-height: 1.6;
   color: rgb(var(--v-theme-on-surface));
+}
+
+// Override Vuetify typography to use Inter Variable
+.v-application {
+  font-family: "Inter Variable", sans-serif !important;
+
+  // Override all text classes
+  [class*="text-"] {
+    font-family: "Inter Variable", sans-serif !important;
+  }
+
+  // Override heading classes
+  h1, h2, h3, h4, h5, h6,
+  .text-h1, .text-h2, .text-h3, .text-h4, .text-h5, .text-h6 {
+    font-family: "Inter Variable", sans-serif !important;
+  }
+
+  // Override body text classes
+  .text-body-1, .text-body-2, .text-subtitle-1, .text-subtitle-2,
+  .text-caption, .text-overline, .text-button {
+    font-family: "Inter Variable", sans-serif !important;
+  }
 }
 
 // =============================================================================
