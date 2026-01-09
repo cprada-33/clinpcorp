@@ -2,6 +2,6 @@
   <div>
     <StaticHomeBanner />
     <StaticHomeServices />
-    <StaticHomeRequestInfo />
+    <!--  <StaticHomeRequestInfo /> -->
   </div>
 </template>

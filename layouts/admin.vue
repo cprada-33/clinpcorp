@@ -7,6 +7,8 @@
         <slot />
       </v-container>
     </v-main>
+
+    <layout-language-switcher />
   </v-app>
 </template>
 

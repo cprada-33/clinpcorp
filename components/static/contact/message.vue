@@ -3,13 +3,13 @@
     <v-row>
       <v-col cols="12">
         <h2 class="text-h5 font-weight-bold mb-8 text-center">
-          Send us a Message
+          {{ $t("forms.message.title") }}
         </h2>
 
         <v-form ref="form" @submit.prevent="handleSubmit">
           <v-row>
             <v-col cols="12">
-              <label class="form-label">Name</label>
+              <label class="form-label">{{ $t("forms.message.name") }}</label>
               <v-text-field
                 v-model="formData.name"
                 variant="outlined"
@@ -20,7 +20,7 @@
             </v-col>
 
             <v-col cols="12">
-              <label class="form-label">Email Address</label>
+              <label class="form-label">{{ $t("forms.message.email") }}</label>
               <v-text-field
                 v-model="formData.email"
                 type="email"
@@ -32,7 +32,7 @@
             </v-col>
 
             <v-col cols="12">
-              <label class="form-label">Subject</label>
+              <label class="form-label">{{ $t("forms.message.subject") }}</label>
               <v-text-field
                 v-model="formData.subject"
                 variant="outlined"
@@ -43,7 +43,7 @@
             </v-col>
 
             <v-col cols="12">
-              <label class="form-label">Message</label>
+              <label class="form-label">{{ $t("forms.message.message") }}</label>
               <v-textarea
                 v-model="formData.message"
                 variant="outlined"
@@ -60,7 +60,7 @@
                 size="large"
                 class="px-8"
                 :loading="loading">
-                Send Message
+                {{ $t("forms.message.submit") }}
               </v-btn>
             </v-col>
           </v-row>
@@ -71,6 +71,9 @@
 </template>
 
 <script setup lang="ts">
+import { useI18n } from "vue-i18n";
+
+const { t } = useI18n();
 const form = ref();
 const loading = ref(false);
 
@@ -82,10 +85,10 @@ const formData = reactive({
 });
 
 const rules = {
-  required: (value: string) => !!value || "This field is required",
+  required: (value: string) => !!value || t("forms.validation.required"),
   email: (value: string) => {
     const pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    return pattern.test(value) || "Please enter a valid email address";
+    return pattern.test(value) || t("forms.validation.emailValid");
   },
 };
 

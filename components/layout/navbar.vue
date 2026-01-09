@@ -44,7 +44,7 @@
         {{ t("navigation.contact") }}
       </v-btn>
     </v-toolbar-items>
-
+    <!--
     <v-spacer />
 
     <div class="d-flex align-center pr-7">
@@ -58,6 +58,7 @@
       <common-language-switcher class="hidden-sm-and-down mr-2" color="black" />
       <v-app-bar-nav-icon class="hidden-md-and-up" @click="drawer = !drawer" />
     </div>
+    -->
   </v-app-bar>
 
   <v-navigation-drawer

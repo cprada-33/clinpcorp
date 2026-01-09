@@ -7,6 +7,7 @@
     </v-main>
 
     <layout-footer />
+    <layout-language-switcher />
   </v-app>
 </template>
 

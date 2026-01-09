@@ -5,11 +5,11 @@
         <div class="banner-image-wrapper">
           <img
             src="/layout/banner_about.jpg"
-            alt="About Us"
+            :alt="$t('about.banner.imageAlt')"
             class="banner-image" />
           <div class="banner-overlay"></div>
           <div class="banner-content">
-            <h1 class="banner-title">Your Logistics & Commercial Partner</h1>
+            <h1 class="banner-title">{{ $t("about.banner.title") }}</h1>
           </div>
         </div>
       </v-col>

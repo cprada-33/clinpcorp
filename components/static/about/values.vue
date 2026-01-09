@@ -2,9 +2,9 @@
   <v-container class="py-15">
     <v-row>
       <v-col cols="12" class="text-center mb-8">
-        <h2 class="text-h3 font-weight-bold">Our Core Values</h2>
+        <h2 class="text-h3 font-weight-bold">{{ $t("about.corporateValues.title") }}</h2>
         <p class="text-h6 font-weight-regular text-grey-darken-1 mt-4">
-          The principles that guide our commitment to excellence
+          {{ $t("about.corporateValues.subtitle") }}
         </p>
       </v-col>
     </v-row>
@@ -26,26 +26,28 @@
 </template>
 
 <script setup lang="ts">
-const values = [
+import { useI18n } from "vue-i18n";
+
+const { t } = useI18n();
+
+const values = computed(() => [
   {
     id: 1,
     image: "/layout/value-uno.png",
-    title: "Integrity and Trust",
-    description: "We act with honesty and transparency in all our operations.",
+    title: t("about.corporateValues.values.integrity.title"),
+    description: t("about.corporateValues.values.integrity.description"),
   },
   {
     id: 2,
     image: "/layout/value-dos.png",
-    title: "Synergy and Innovation",
-    description:
-      "We enhance value through internal collaboration and the constant pursuit of better solutions.",
+    title: t("about.corporateValues.values.synergy.title"),
+    description: t("about.corporateValues.values.synergy.description"),
   },
   {
     id: 3,
     image: "/layout/value-tres.png",
-    title: "Commitment and Excellence",
-    description:
-      "We are dedicated to exceeding expectations with impeccable and secure execution.",
+    title: t("about.corporateValues.values.commitment.title"),
+    description: t("about.corporateValues.values.commitment.description"),
   },
-];
+]);
 </script>

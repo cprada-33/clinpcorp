@@ -40,88 +40,83 @@
 </template>
 
 <script setup lang="ts">
-const bannerData = {
-  title: "Maritime Services",
-  description:
-    "Comprehensive maritime transportation solutions including vessel chartering, port operations, and cargo management. We provide end-to-end maritime services to ensure your cargo reaches its destination safely and efficiently.",
+import { useI18n } from "vue-i18n";
+
+const { t } = useI18n();
+
+const bannerData = computed(() => ({
+  title: t("services.maritime.bannerTitle"),
+  description: t("services.maritime.bannerDescription"),
   imageSrc: "/layout/banner_one.webp",
-  imageAlt: "Maritime Services",
-  buttonText: "Contact Us",
+  imageAlt: t("services.maritime.bannerTitle"),
+  buttonText: t("services.banner.buttonText"),
   buttonColor: "secondary",
   imagePosition: "right" as const,
-};
+}));
 
-const baseFreightData = {
-  title: "Base Freight for Strategic Routes",
+const baseFreightData = computed(() => ({
+  title: t("services.maritime.baseFreight.title"),
   products: [
     {
       id: 1,
       icon: "mdi-ferry",
-      title: "Asia-Pacific Express (APX)",
-      description:
-        "Dedicated sea freight from Shanghai, Ningbo, and Guangzhou to destination ports without cargo transshipment.",
+      title: t("services.maritime.baseFreight.apx.title"),
+      description: t("services.maritime.baseFreight.apx.description"),
     },
     {
       id: 2,
       icon: "mdi-ferry",
-      title: "Americas Short Sea (ASS)",
-      description:
-        "Rapid cargo mobilization service from Miami and Los Angeles to key ports in Central America and the Caribbean, with high frequencies.",
+      title: t("services.maritime.baseFreight.ass.title"),
+      description: t("services.maritime.baseFreight.ass.description"),
     },
     {
       id: 3,
       icon: "mdi-ferry",
-      title: "Med-Europe Connect (MEC)",
-      description:
-        "Freight from Turkish and Spanish ports (e.g., Mersin and Valencia) to Central America and the Caribbean, efficiently connecting with the European and Mediterranean markets.",
+      title: t("services.maritime.baseFreight.mec.title"),
+      description: t("services.maritime.baseFreight.mec.description"),
     },
   ],
-};
+}));
 
-const specializedCapacityData = {
-  title: "Specialized Capacity Products",
+const specializedCapacityData = computed(() => ({
+  title: t("services.maritime.specializedCapacity.title"),
   products: [
     {
       id: 4,
       icon: "mdi-calendar-check",
-      title: "Guaranteed Slot Charter",
-      description:
-        "Guaranteed space reservation (slots) for clients with high and recurring volumes, ensuring capacity even during peak season.",
+      title: t("services.maritime.specializedCapacity.guaranteedSlot.title"),
+      description: t("services.maritime.specializedCapacity.guaranteedSlot.description"),
     },
     {
       id: 5,
       icon: "mdi-ship-wheel",
-      title: "Dedicated Vessel Service (Bareboat Charter)",
-      description:
-        "Full charter of a vessel for a single client, ideal for large-scale projects or specialized cargo requiring exclusive routing and scheduling.",
+      title: t("services.maritime.specializedCapacity.dedicatedVessel.title"),
+      description: t("services.maritime.specializedCapacity.dedicatedVessel.description"),
     },
     {
       id: 6,
       icon: "mdi-clock-fast",
-      title: "Priority Loading Window (VEP)",
-      description:
-        "Loading and unloading priority for clients with time-sensitive goods, guaranteeing compliance with departure and arrival dates.",
+      title: t("services.maritime.specializedCapacity.priorityLoading.title"),
+      description: t("services.maritime.specializedCapacity.priorityLoading.description"),
     },
   ],
-};
+}));
 
-const freightManagementData = {
-  title: "Freight Management Products",
+const freightManagementData = computed(() => ({
+  title: t("services.maritime.freightManagement.title"),
   products: [
     {
       id: 7,
       icon: "mdi-file-document-outline",
-      title: "Flat Rate Contract",
-      description:
-        "Long-term agreement that freezes the base freight rate for a determined volume, protecting the client from market volatility, for established short periods.",
+      title: t("services.maritime.freightManagement.flatRate.title"),
+      description: t("services.maritime.freightManagement.flatRate.description"),
     },
     {
       id: 8,
       icon: "mdi-package-variant",
-      title: "Integrated Multimodal Freight",
-      description:
-        '"All-in" rate that integrates the maritime cost with subsequent land transport, in a single quote and invoice, simplifying management and total cost.',
+      title: t("services.maritime.freightManagement.integratedMultimodal.title"),
+      description: t("services.maritime.freightManagement.integratedMultimodal.description"),
     },
   ],
-};
+}));
 </script>

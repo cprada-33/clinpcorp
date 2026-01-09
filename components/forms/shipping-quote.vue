@@ -4,21 +4,21 @@
       <!-- Route Section -->
       <v-row>
         <v-col cols="12">
-          <h3>Route Information</h3>
+          <h3>{{ $t("forms.shippingQuote.routeInformation") }}</h3>
         </v-col>
         <v-col cols="12" md="6">
           <FormsUnifiedPortSearch
             v-model="formData.routeFrom"
-            label="From (Port/City)"
-            placeholder="e.g., Shanghai, China"
+            :label="$t('forms.shippingQuote.from')"
+            :placeholder="$t('forms.shippingQuote.fromPlaceholder')"
             required
             @port-selected="onFromPortSelected" />
         </v-col>
         <v-col cols="12" md="6">
           <FormsUnifiedPortSearch
             v-model="formData.routeTo"
-            label="To (Port/City)"
-            placeholder="e.g., Los Angeles, USA"
+            :label="$t('forms.shippingQuote.to')"
+            :placeholder="$t('forms.shippingQuote.toPlaceholder')"
             required
             @port-selected="onToPortSelected" />
         </v-col>
@@ -27,13 +27,13 @@
       <!-- Commodity Section -->
       <v-row>
         <v-col cols="12">
-          <h3>Commodity</h3>
+          <h3>{{ $t("forms.booking.commodity") }}</h3>
         </v-col>
         <v-col cols="12">
           <v-select
             v-model="formData.commodity"
             :items="commodityOptions"
-            label="Select Commodity"
+            :label="$t('forms.booking.selectCommodity')"
             variant="outlined"
             required />
         </v-col>
@@ -42,20 +42,20 @@
       <!-- Container Section -->
       <v-row>
         <v-col cols="12">
-          <h3>Container Details</h3>
+          <h3>{{ $t("forms.booking.containerDetails") }}</h3>
         </v-col>
         <v-col cols="12">
           <v-select
             v-model="formData.containerType"
             :items="containerOptions"
-            label="Container Type and Size"
+            :label="$t('forms.booking.containerType')"
             variant="outlined"
             required />
         </v-col>
         <v-col cols="12" md="6">
           <v-text-field
             v-model.number="formData.numberOfContainers"
-            label="Number of Containers"
+            :label="$t('forms.booking.numberOfContainers')"
             type="number"
             variant="outlined"
             required />
@@ -63,7 +63,7 @@
         <v-col cols="12" md="6">
           <v-text-field
             v-model.number="formData.weightPerContainer"
-            label="Weight per Container (kg)"
+            :label="$t('forms.booking.weightPerContainer')"
             type="number"
             variant="outlined"
             required />
@@ -73,12 +73,12 @@
       <!-- Dates Section -->
       <v-row>
         <v-col cols="12">
-          <h3>Dates</h3>
+          <h3>{{ $t("forms.shippingQuote.dates") }}</h3>
         </v-col>
         <v-col cols="12" md="6">
           <v-text-field
             v-model="formData.effectiveDate"
-            label="Effective Date"
+            :label="$t('forms.shippingQuote.effectiveDate')"
             type="date"
             variant="outlined"
             :min="today"
@@ -87,7 +87,7 @@
         <v-col cols="12" md="6">
           <v-text-field
             v-model="formData.expiryDate"
-            label="Expiry Date"
+            :label="$t('forms.shippingQuote.expiryDate')"
             type="date"
             variant="outlined"
             required />
@@ -97,26 +97,26 @@
       <!-- Company Details Section -->
       <v-row>
         <v-col cols="12">
-          <h3>Company Details</h3>
+          <h3>{{ $t("forms.booking.companyDetails") }}</h3>
         </v-col>
         <v-col cols="12" md="6">
           <v-text-field
             v-model="formData.companyName"
-            label="Company Name"
+            :label="$t('forms.booking.companyName')"
             variant="outlined"
             required />
         </v-col>
         <v-col cols="12" md="6">
           <v-text-field
             v-model="formData.country"
-            label="Country"
+            :label="$t('forms.booking.country')"
             variant="outlined"
             required />
         </v-col>
         <v-col cols="12">
           <v-text-field
             v-model="formData.companyEmail"
-            label="Company Email"
+            :label="$t('forms.booking.companyEmail')"
             type="email"
             variant="outlined"
             required />
@@ -144,7 +144,7 @@
             size="large"
             :disabled="!valid || isSubmitting"
             :loading="isSubmitting">
-            {{ isSubmitting ? "Submitting..." : "Submit Quote Request" }}
+            {{ isSubmitting ? $t("forms.shippingQuote.submitting") : $t("forms.shippingQuote.submit") }}
           </v-btn>
         </v-col>
       </v-row>

@@ -2,14 +2,14 @@
   <v-container class="py-15">
     <v-row>
       <v-col cols="12" class="text-center">
-        <h2 class="text-h3 font-weight-bold">Contact Our Team</h2>
+        <h2 class="text-h3 font-weight-bold">{{ $t("staticContent.contactMain.title") }}</h2>
       </v-col>
     </v-row>
 
     <v-row>
       <v-col cols="12" class="text-center mb-8">
         <p class="text-h6 font-weight-regular text-grey-darken-1">
-          Reach out for support or general questions. We're here to help.
+          {{ $t("staticContent.contactMain.subtitle") }}
         </p>
       </v-col>
     </v-row>

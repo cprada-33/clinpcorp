@@ -20,7 +20,7 @@
         <common-btn
           :text="$t('home.services.viewAll')"
           class="bg-secondary my-10"
-          :to="$localePath('/services')" />
+          :to="$localePath('/services/maritime')" />
       </v-col>
     </v-row>
   </v-container>
