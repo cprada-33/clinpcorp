@@ -14,8 +14,8 @@ export default {
   },
   home: {
     banner: {
-      title: "GLOBAL SHIPPING & LOGISTICS",
-      subtitle: "Your partner in global logistics solutions",
+      title: "CLINPCORP",
+      subtitle: "Leader opening new frontiers",
       cta: "View ships",
     },
     services: {
@@ -26,13 +26,13 @@ export default {
   contact: {
     title: "Contact",
     worldMapAlt: "world-map",
-    phone: "+1 786 6593582",
+    phone: "+58 412 860 8712 / +1 786 6593582",
     email: "info{'@'}clinpcorp.com",
     offices: {
       title: "OFFICES",
       usa: {
-        country: "United States",
-        address: "5903 NW 102 Ave, Unit 2. Doral, FL 33178.",
+        country: "Costa Rica",
+        address: "Guchipilin Escazú Torre VGM. San José, Costa Rica.",
       },
       panama: {
         country: "Panama",
@@ -68,16 +68,21 @@ export default {
         ass: {
           title: "Americas Short Sea (ASS)",
           description:
-            "Rapid cargo mobilization service from Miami and Los Angeles to key ports in Central America and the Caribbean, with high frequencies.",
+            "Rapid cargo mobilization service from Miami and Houston to key ports in Central America and the Caribbean, with high frequencies.",
         },
         mec: {
           title: "Med-Europe Connect (MEC)",
           description:
             "Freight from Turkish and Spanish ports (e.g., Mersin and Valencia) to Central America and the Caribbean, efficiently connecting with the European and Mediterranean markets.",
         },
+        intra: {
+          title: "Intracaribe (INT)",
+          description:
+            "Freight from various points in the Caribbean such as Venezuela, Barbados, Trinidad, Jamaica, Dominican Republic and Panama.",
+        },
       },
-      specializedCapacity: {
-        title: "Specialized Capacity Products",
+      specializedCargo: {
+        title: "Specialized and Oversized Cargo Services",
         guaranteedSlot: {
           title: "Guaranteed Slot Charter",
           description:
@@ -92,6 +97,16 @@ export default {
           title: "Priority Loading Window (VEP)",
           description:
             "Loading and unloading priority for clients with time-sensitive goods, guaranteeing compliance with departure and arrival dates.",
+        },
+        trampCargo: {
+          title: "Tramp Cargo Freight (TCP)",
+          description:
+            "Bulk, breakbulk and project cargo handling and transportation.",
+        },
+        tankersCarriers: {
+          title: "Tankers and Chemical Carriers (TCC)",
+          description:
+            "Specialized vessels for the transport of crude oil, petroleum products, and bulk chemicals.",
         },
       },
       freightManagement: {
@@ -242,15 +257,18 @@ export default {
       values: {
         integrity: {
           title: "Integrity and Trust",
-          description: "We act with honesty and transparency in all our operations.",
+          description:
+            "We act with honesty and transparency in all our operations.",
         },
         synergy: {
           title: "Synergy and Innovation",
-          description: "We enhance value through internal collaboration and the constant pursuit of better solutions.",
+          description:
+            "We enhance value through internal collaboration and the constant pursuit of better solutions.",
         },
         commitment: {
           title: "Commitment and Excellence",
-          description: "We are dedicated to exceeding expectations with impeccable and secure execution.",
+          description:
+            "We are dedicated to exceeding expectations with impeccable and secure execution.",
         },
       },
     },
@@ -304,7 +322,8 @@ export default {
       trackingId: "Tracking ID",
       trackingIdPlaceholder: "Enter your tracking ID (e.g., NG123456789)",
       bookingReference: "Booking Reference",
-      bookingReferencePlaceholder: "Enter your booking reference (e.g., BKG-2025-001234)",
+      bookingReferencePlaceholder:
+        "Enter your booking reference (e.g., BKG-2025-001234)",
       trackShipment: "Track Shipment",
       noTrackingId: "Don't have a tracking ID? Contact our team",
       contactUs: "Contact Us",
@@ -321,8 +340,10 @@ export default {
       required: "This field is required",
       emailValid: "Please enter a valid email address",
       minLength: "Must be at least {min} characters",
-      trackingIdFormat: "Tracking ID must contain only letters, numbers, and hyphens",
-      shipmentNotFound: "Shipment not found or booking reference doesn't match. Please verify your information.",
+      trackingIdFormat:
+        "Tracking ID must contain only letters, numbers, and hyphens",
+      shipmentNotFound:
+        "Shipment not found or booking reference doesn't match. Please verify your information.",
     },
   },
   admin: {
@@ -334,9 +355,11 @@ export default {
       recentQuotes: "Recent Quotes",
       recentBookings: "Recent Bookings",
       noQuotes: "No quotes yet",
-      noQuotesDescription: "Quotes will appear here when customers submit quote requests",
+      noQuotesDescription:
+        "Quotes will appear here when customers submit quote requests",
       noBookings: "No bookings yet",
-      noBookingsDescription: "Bookings will appear here when customers submit booking requests",
+      noBookingsDescription:
+        "Bookings will appear here when customers submit booking requests",
       quotesByStatus: "Quotes by Status",
       bookingsByStatus: "Bookings by Status",
       totalQuotes: "Total Quotes",
@@ -351,7 +374,8 @@ export default {
       retry: "Retry",
       noRequestsFound: "No requests found",
       adjustFilters: "Try adjusting your filters",
-      requestsWillAppear: "Requests will appear here when customers submit them",
+      requestsWillAppear:
+        "Requests will appear here when customers submit them",
       loadMore: "Load More",
     },
     shipments: {
@@ -381,7 +405,8 @@ export default {
       currentStatus: "Current Status",
       tracking: "Tracking",
       newStatus: "New Status *",
-      transshipmentRequired: "Transshipment location is required for this status",
+      transshipmentRequired:
+        "Transshipment location is required for this status",
     },
     login: {
       title: "Admin Login",
@@ -413,7 +438,8 @@ export default {
   },
   footer: {
     companyTitle: "Clinpcorp Corporation",
-    companyDescription: "Your trusted partner in global logistics and freight forwarding. Delivering excellence across continents.",
+    companyDescription:
+      "Your trusted partner in global logistics and freight forwarding. Delivering excellence across continents.",
     servicesTitle: "Services",
     multimodalLogistic: "Multimodal Logistic Agent",
     freightForwarder: "Freight Forwarder",
@@ -429,16 +455,21 @@ export default {
   },
   tracking: {
     title: "Track Your Shipment",
-    subtitle: "Enter your tracking ID and identification document to view shipment details",
+    subtitle:
+      "Enter your tracking ID and identification document to view shipment details",
     howToTrack: "How to Track Your Shipment",
     step1Title: "Enter Tracking ID",
-    step1Description: "Input the tracking ID provided when you created your shipment",
+    step1Description:
+      "Input the tracking ID provided when you created your shipment",
     step2Title: "Verify Identity",
-    step2Description: "Enter your identification document for security verification",
+    step2Description:
+      "Enter your identification document for security verification",
     step3Title: "View Details",
-    step3Description: "Access real-time updates and detailed shipment information",
+    step3Description:
+      "Access real-time updates and detailed shipment information",
     pageTitle: "Track Your Shipment - Clinpcorp",
-    pageDescription: "Track your shipment in real-time with our advanced tracking system.",
+    pageDescription:
+      "Track your shipment in real-time with our advanced tracking system.",
   },
   staticContent: {
     contactChannels: {
@@ -449,7 +480,8 @@ export default {
     },
     contactMain: {
       title: "Contact Our Team",
-      subtitle: "Reach out for support or general questions. We're here to help.",
+      subtitle:
+        "Reach out for support or general questions. We're here to help.",
     },
   },
 };

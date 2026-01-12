@@ -75,29 +75,57 @@ const baseFreightData = computed(() => ({
       title: t("services.maritime.baseFreight.mec.title"),
       description: t("services.maritime.baseFreight.mec.description"),
     },
+    {
+      id: 4,
+      icon: "mdi-ferry",
+      title: t("services.maritime.baseFreight.intra.title"),
+      description: t("services.maritime.baseFreight.intra.description"),
+    },
   ],
 }));
 
 const specializedCapacityData = computed(() => ({
-  title: t("services.maritime.specializedCapacity.title"),
+  title: t("services.maritime.specializedCargo.title"),
   products: [
     {
-      id: 4,
-      icon: "mdi-calendar-check",
-      title: t("services.maritime.specializedCapacity.guaranteedSlot.title"),
-      description: t("services.maritime.specializedCapacity.guaranteedSlot.description"),
-    },
-    {
       id: 5,
-      icon: "mdi-ship-wheel",
-      title: t("services.maritime.specializedCapacity.dedicatedVessel.title"),
-      description: t("services.maritime.specializedCapacity.dedicatedVessel.description"),
+      icon: "mdi-calendar-check",
+      title: t("services.maritime.specializedCargo.guaranteedSlot.title"),
+      description: t(
+        "services.maritime.specializedCargo.guaranteedSlot.description"
+      ),
     },
     {
       id: 6,
+      icon: "mdi-ship-wheel",
+      title: t("services.maritime.specializedCargo.dedicatedVessel.title"),
+      description: t(
+        "services.maritime.specializedCargo.dedicatedVessel.description"
+      ),
+    },
+    {
+      id: 7,
       icon: "mdi-clock-fast",
-      title: t("services.maritime.specializedCapacity.priorityLoading.title"),
-      description: t("services.maritime.specializedCapacity.priorityLoading.description"),
+      title: t("services.maritime.specializedCargo.priorityLoading.title"),
+      description: t(
+        "services.maritime.specializedCargo.priorityLoading.description"
+      ),
+    },
+    {
+      id: 8,
+      icon: "mdi-truck-fast",
+      title: t("services.maritime.specializedCargo.trampCargo.title"),
+      description: t(
+        "services.maritime.specializedCargo.trampCargo.description"
+      ),
+    },
+    {
+      id: 9,
+      icon: "mdi-ship-wheel",
+      title: t("services.maritime.specializedCargo.tankersCarriers.title"),
+      description: t(
+        "services.maritime.specializedCargo.tankersCarriers.description"
+      ),
     },
   ],
 }));
@@ -109,13 +137,19 @@ const freightManagementData = computed(() => ({
       id: 7,
       icon: "mdi-file-document-outline",
       title: t("services.maritime.freightManagement.flatRate.title"),
-      description: t("services.maritime.freightManagement.flatRate.description"),
+      description: t(
+        "services.maritime.freightManagement.flatRate.description"
+      ),
     },
     {
       id: 8,
       icon: "mdi-package-variant",
-      title: t("services.maritime.freightManagement.integratedMultimodal.title"),
-      description: t("services.maritime.freightManagement.integratedMultimodal.description"),
+      title: t(
+        "services.maritime.freightManagement.integratedMultimodal.title"
+      ),
+      description: t(
+        "services.maritime.freightManagement.integratedMultimodal.description"
+      ),
     },
   ],
 }));

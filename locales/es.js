@@ -14,8 +14,8 @@ export default {
   },
   home: {
     banner: {
-      title: "ENVÍO Y LOGÍSTICA GLOBAL",
-      subtitle: "Tu socio en soluciones logísticas globales",
+      title: "CLINPCORP",
+      subtitle: "Lider abriendo nuevas fronteras",
       cta: "Ver embarcaciones",
     },
     services: {
@@ -26,13 +26,13 @@ export default {
   contact: {
     title: "Contacto",
     worldMapAlt: "mapa-mundial",
-    phone: "+1 786 6593582",
+    phone: "+58 412 860 8712 / +1 786 6593582",
     email: "info{'@'}clinpcorp.com",
     offices: {
       title: "OFICINAS",
       usa: {
-        country: "Estados Unidos",
-        address: "5903 NW 102 Ave, Unit 2. Doral, FL 33178.",
+        country: "Costa Rica",
+        address: "Guchipilin Escazú Torre VGM. San José, Costa Rica.",
       },
       panama: {
         country: "Panamá",
@@ -68,16 +68,21 @@ export default {
         ass: {
           title: "Americas Short Sea (ASS)",
           description:
-            "Servicio de movilización rápida de carga desde Miami y Los Ángeles hacia puertos clave de Centroamérica y el Caribe, con altas frecuencias.",
+            "Servicio de movilización rápida de carga desde Miami y Houston hacia puertos clave de Centroamérica y el Caribe, con altas frecuencias.",
         },
         mec: {
           title: "Med-Europe Connect (MEC)",
           description:
             "Flete desde puertos turcos y españoles (ej. Mersin y Valencia) hacia Centroamérica y el Caribe, conectando eficientemente con los mercados europeos y mediterráneos.",
         },
+        intra: {
+          title: "Intracaribe (INT)",
+          description:
+            "Fletes desde diversos puntos del Caribe como Venezuela, Barbados, Trinidad, Jamaica, Dominicana y Panamá.",
+        },
       },
-      specializedCapacity: {
-        title: "Productos de Capacidad Especializada",
+      specializedCargo: {
+        title: "Servicios de Carga especializada y volumétrica",
         guaranteedSlot: {
           title: "Garantía de Slot Charter",
           description:
@@ -92,6 +97,16 @@ export default {
           title: "Ventana de Carga Prioritaria (VEP)",
           description:
             "Prioridad de carga y descarga para clientes con mercancías sensibles al tiempo, garantizando el cumplimiento de fechas de salida y llegada.",
+        },
+        trampCargo: {
+          title: "Fletes Cargas Tramp (TCP)",
+          description:
+            "Movilización de carga volumétricas graneleras, sueltas y proyecto.",
+        },
+        tankersCarriers: {
+          title: "Tanqueros y Quimiqueros (TCC)",
+          description:
+            "Buques especializados para la movilización de, petróleo, combustible y químicos en general.",
         },
       },
       freightManagement: {
@@ -242,15 +257,18 @@ export default {
       values: {
         integrity: {
           title: "Integridad y Confianza",
-          description: "Actuamos con honestidad y transparencia en todas nuestras operaciones.",
+          description:
+            "Actuamos con honestidad y transparencia en todas nuestras operaciones.",
         },
         synergy: {
           title: "Sinergia e Innovación",
-          description: "Potenciamos el valor a través de la colaboración interna y la búsqueda constante de mejores soluciones.",
+          description:
+            "Potenciamos el valor a través de la colaboración interna y la búsqueda constante de mejores soluciones.",
         },
         commitment: {
           title: "Compromiso y Excelencia",
-          description: "Nos dedicamos a superar expectativas con una ejecución impecable y segura.",
+          description:
+            "Nos dedicamos a superar expectativas con una ejecución impecable y segura.",
         },
       },
     },
@@ -304,7 +322,8 @@ export default {
       trackingId: "ID de Rastreo",
       trackingIdPlaceholder: "Ingrese su ID de rastreo (ej., NG123456789)",
       bookingReference: "Referencia de Reserva",
-      bookingReferencePlaceholder: "Ingrese su referencia de reserva (ej., BKG-2025-001234)",
+      bookingReferencePlaceholder:
+        "Ingrese su referencia de reserva (ej., BKG-2025-001234)",
       trackShipment: "Rastrear Envío",
       noTrackingId: "¿No tiene un ID de rastreo? Contacte a nuestro equipo",
       contactUs: "Contáctenos",
@@ -321,8 +340,10 @@ export default {
       required: "Este campo es requerido",
       emailValid: "Por favor ingrese un correo electrónico válido",
       minLength: "Debe tener al menos {min} caracteres",
-      trackingIdFormat: "El ID de rastreo debe contener solo letras, números y guiones",
-      shipmentNotFound: "Envío no encontrado o la referencia de reserva no coincide. Por favor verifique su información.",
+      trackingIdFormat:
+        "El ID de rastreo debe contener solo letras, números y guiones",
+      shipmentNotFound:
+        "Envío no encontrado o la referencia de reserva no coincide. Por favor verifique su información.",
     },
   },
   admin: {
@@ -334,9 +355,11 @@ export default {
       recentQuotes: "Cotizaciones Recientes",
       recentBookings: "Reservas Recientes",
       noQuotes: "No hay cotizaciones aún",
-      noQuotesDescription: "Las cotizaciones aparecerán aquí cuando los clientes envíen solicitudes de cotización",
+      noQuotesDescription:
+        "Las cotizaciones aparecerán aquí cuando los clientes envíen solicitudes de cotización",
       noBookings: "No hay reservas aún",
-      noBookingsDescription: "Las reservas aparecerán aquí cuando los clientes envíen solicitudes de reserva",
+      noBookingsDescription:
+        "Las reservas aparecerán aquí cuando los clientes envíen solicitudes de reserva",
       quotesByStatus: "Cotizaciones por Estado",
       bookingsByStatus: "Reservas por Estado",
       totalQuotes: "Total de Cotizaciones",
@@ -351,7 +374,8 @@ export default {
       retry: "Reintentar",
       noRequestsFound: "No se encontraron solicitudes",
       adjustFilters: "Intente ajustar sus filtros",
-      requestsWillAppear: "Las solicitudes aparecerán aquí cuando los clientes las envíen",
+      requestsWillAppear:
+        "Las solicitudes aparecerán aquí cuando los clientes las envíen",
       loadMore: "Cargar Más",
     },
     shipments: {
@@ -367,7 +391,8 @@ export default {
     },
     shipmentCreate: {
       title: "Crear Nuevo Envío",
-      subtitle: "Ingrese los detalles del envío para crear una nueva entrada de rastreo",
+      subtitle:
+        "Ingrese los detalles del envío para crear una nueva entrada de rastreo",
       successTitle: "¡Envío Creado Exitosamente!",
       viewShipment: "Ver Envío",
       errorTitle: "Error al Crear Envío",
@@ -381,16 +406,19 @@ export default {
       currentStatus: "Estado Actual",
       tracking: "Rastreo",
       newStatus: "Nuevo Estado *",
-      transshipmentRequired: "La ubicación de transbordo es requerida para este estado",
+      transshipmentRequired:
+        "La ubicación de transbordo es requerida para este estado",
     },
     login: {
       title: "Inicio de Sesión de Administrador",
       subtitle: "Acceso al panel de administración",
       resetPasswordTitle: "Restablecer Contraseña",
-      resetSuccess: "¡Correo de restablecimiento de contraseña enviado exitosamente! Revise su bandeja de entrada.",
+      resetSuccess:
+        "¡Correo de restablecimiento de contraseña enviado exitosamente! Revise su bandeja de entrada.",
       cancel: "Cancelar",
       sendResetLink: "Enviar Enlace de Restablecimiento",
-      invalidCredentials: "Correo electrónico o contraseña inválidos. Por favor intente de nuevo.",
+      invalidCredentials:
+        "Correo electrónico o contraseña inválidos. Por favor intente de nuevo.",
       enterEmail: "Por favor ingrese su correo electrónico",
     },
     status: {
@@ -413,7 +441,8 @@ export default {
   },
   footer: {
     companyTitle: "Clinpcorp Corporation",
-    companyDescription: "Tu socio de confianza en logística global y transitario. Entregando excelencia en todos los continentes.",
+    companyDescription:
+      "Tu socio de confianza en logística global y transitario. Entregando excelencia en todos los continentes.",
     servicesTitle: "Servicios",
     multimodalLogistic: "Agente Logístico Multimodal",
     freightForwarder: "Agente de Carga",
@@ -429,16 +458,21 @@ export default {
   },
   tracking: {
     title: "Rastrea Tu Envío",
-    subtitle: "Ingresa tu ID de rastreo y documento de identificación para ver los detalles del envío",
+    subtitle:
+      "Ingresa tu ID de rastreo y documento de identificación para ver los detalles del envío",
     howToTrack: "Cómo Rastrear Tu Envío",
     step1Title: "Ingresar ID de Rastreo",
-    step1Description: "Ingresa el ID de rastreo proporcionado cuando creaste tu envío",
+    step1Description:
+      "Ingresa el ID de rastreo proporcionado cuando creaste tu envío",
     step2Title: "Verificar Identidad",
-    step2Description: "Ingresa tu documento de identificación para verificación de seguridad",
+    step2Description:
+      "Ingresa tu documento de identificación para verificación de seguridad",
     step3Title: "Ver Detalles",
-    step3Description: "Accede a actualizaciones en tiempo real e información detallada del envío",
+    step3Description:
+      "Accede a actualizaciones en tiempo real e información detallada del envío",
     pageTitle: "Rastrea Tu Envío - Clinpcorp",
-    pageDescription: "Rastrea tu envío en tiempo real con nuestro sistema de rastreo avanzado.",
+    pageDescription:
+      "Rastrea tu envío en tiempo real con nuestro sistema de rastreo avanzado.",
   },
   staticContent: {
     contactChannels: {
@@ -449,7 +483,8 @@ export default {
     },
     contactMain: {
       title: "Contacta a Nuestro Equipo",
-      subtitle: "Contáctanos para soporte o preguntas generales. Estamos aquí para ayudarte.",
+      subtitle:
+        "Contáctanos para soporte o preguntas generales. Estamos aquí para ayudarte.",
     },
   },
 };
