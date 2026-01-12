@@ -1,22 +1,18 @@
 <template>
   <div class="banner-container">
-    <img
-      src="/layout/banner_one.webp"
-      alt="Banner"
-      class="banner-image">
+    <img src="/layout/banner_one.jpeg" alt="Banner" class="banner-image" />
     <div class="image-overlay" />
-    <div class="banner-content">
+    <!-- <div class="banner-content">
       <h1 class="banner-title">{{ $t("home.banner.title") }}</h1>
       <h2 class="banner-subtitle">
         {{ $t("home.banner.subtitle") }}
       </h2>
-      <!-- <common-btn :text="$t('home.banner.cta')" class="banner-cta" /> -->
-    </div>
+      <common-btn :text="$t('home.banner.cta')" class="banner-cta" />
+    </div> -->
   </div>
 </template>
 
-<script lang="ts" setup>
-</script>
+<script lang="ts" setup></script>
 
 <style scoped>
 .banner-container {

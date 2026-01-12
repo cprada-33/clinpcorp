@@ -42,11 +42,11 @@ const selectOption = (optionId: string) => {
   selectedOption.value = selectedOption.value === optionId ? "" : optionId;
 };
 
-const getSelectedOptionTitle = () => {
-  if (selectedOption.value === "quote") return "Request a Quote";
-  if (selectedOption.value === "booking") return "Make a Booking";
-  return "";
-};
+// const getSelectedOptionTitle = () => {
+//   if (selectedOption.value === "quote") return "Request a Quote";
+//   if (selectedOption.value === "booking") return "Make a Booking";
+//   return "";
+// };
 
 watch(selectedOption, (newValue) => {
   if (newValue) {
